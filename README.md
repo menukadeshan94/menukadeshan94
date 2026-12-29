@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2EA043&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Menuka+Deshan+%F0%9F%91%8B;IT+%2F+Software+Staff+%40+NSBM+Green+University;MSc+in+Information+Technology+(In+Progress);I+love+tackling+challenging+problems." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2EA043&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Menuka+Deshan+%F0%9F%91%8B;Software+Engineer+-+Junior+%40+NSBM+Green+University;MSc+in+Information+Technology+(Completed);I+love+tackling+challenging+problems." alt="Typing SVG" />
 </a>
 
 <img src="https://komarev.com/ghpvc/?username=menukadeshan94&label=Profile%20Views&color=2ea043&style=flat" alt="profile views" />
@@ -12,7 +12,7 @@
 
 ### 👨‍💻 About Me
 
-- 🏢 Working as **IT / Software Staff** at **NSBM Green University**
+- 🏢 Working as **Software Engineer - Junior** at **NSBM Green University**
 - 🎓 MSc in Information Technology - Distinction | Batch Top
 - 🌱 Always learning — deepening my skills across web development, backend systems, and IT/networking
 - 💡 I love taking on **challenging work** — it's how I grow
